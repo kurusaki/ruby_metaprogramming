@@ -6,7 +6,7 @@
 
 前回の[第2回「Rubyはすべてオブジェクト」](../02_everything_is_object/README.md)では、値だけでなくクラス自身もオブジェクトであることを確認しました。今回は「インスタンスとは何か」と「クラスを生成する仕組み」から、`Class.class`が`Class`になる理由を掘り下げます。
 
-第3回の動画リンクは公開後に掲載予定です。
+📺 **[動画はこちら](https://youtu.be/FY01axla4uU)**
 
 ## この回で学ぶこと
 
@@ -238,8 +238,8 @@ Sample2では、プログラムの実行中にClass.newで新しいクラスを�
 
 - 第1回：[メタプログラミングとは？](../01_metaprogramming/README.md) — [公開済み動画](https://youtu.be/0CoLsMNxN-8)
 - 第2回：[Rubyはすべてオブジェクト](../02_everything_is_object/README.md) — [公開済み動画](https://youtu.be/Wb56Rch6T6U)
-- 第3回：クラスもオブジェクト（今回）— 動画公開予定
-- 第4回：Object・Class・Module — 予定
+- 第3回：クラスもオブジェクト（今回） — [公開済み動画](https://youtu.be/FY01axla4uU)
+- 第4回：[Object・Class・Module](../04_object_class_module/README.md) — 動画公開予定
 - [シリーズ全体の学習ロードマップ](../README.md)
 
 ## 参考資料
