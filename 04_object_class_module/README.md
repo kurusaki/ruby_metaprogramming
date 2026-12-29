@@ -6,7 +6,7 @@
 
 前回の[第3回「クラスもオブジェクト」](../03_classes_are_objects/README.md)では、`Class.class`が`Class`になる理由を確認しました。そのとき、`Class.superclass`の結果は`Module`でした。今回は、クラスを表すClassがなぜModuleを継承しているのかを手がかりに、Object・Class・Moduleの関係を1枚の図に整理します。
 
-第4回の動画リンクは公開後に掲載予定です。
+📺 **[動画はこちら](https://youtu.be/6G0l4ywk4oY)**
 
 ## この回で学ぶこと
 
@@ -265,7 +265,7 @@ flowchart BT
 - 第1回：[メタプログラミングとは？](../01_metaprogramming/README.md) — [公開済み動画](https://youtu.be/0CoLsMNxN-8)
 - 第2回：[Rubyはすべてオブジェクト](../02_everything_is_object/README.md) — [公開済み動画](https://youtu.be/Wb56Rch6T6U)
 - 第3回：[クラスもオブジェクト](../03_classes_are_objects/README.md) — [公開済み動画](https://youtu.be/FY01axla4uU)
-- 第4回：Object・Class・Module（今回）— 動画公開予定
+- 第4回：Object・Class・Module（今回） — [公開済み動画](https://youtu.be/6G0l4ywk4oY)
 - 第5回：メソッド探索 — 予定
 - [シリーズ全体の学習ロードマップ](../README.md)
 

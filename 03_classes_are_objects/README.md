@@ -239,7 +239,7 @@ Sample2では、プログラムの実行中にClass.newで新しいクラスを�
 - 第1回：[メタプログラミングとは？](../01_metaprogramming/README.md) — [公開済み動画](https://youtu.be/0CoLsMNxN-8)
 - 第2回：[Rubyはすべてオブジェクト](../02_everything_is_object/README.md) — [公開済み動画](https://youtu.be/Wb56Rch6T6U)
 - 第3回：クラスもオブジェクト（今回） — [公開済み動画](https://youtu.be/FY01axla4uU)
-- 第4回：[Object・Class・Module](../04_object_class_module/README.md) — 動画公開予定
+- 第4回：[Object・Class・Module](../04_object_class_module/README.md) — [公開済み動画](https://youtu.be/6G0l4ywk4oY)
 - [シリーズ全体の学習ロードマップ](../README.md)
 
 ## 参考資料
