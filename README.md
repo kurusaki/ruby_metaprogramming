@@ -284,7 +284,7 @@ ruby_metaprogramming/
 | ✅ | 2 | Rubyはすべてオブジェクト | [02_everything_is_object](02_everything_is_object) |
 | ✅ | 3 | クラスもオブジェクト | [03_classes_are_objects](03_classes_are_objects) |
 | ✅ | 4 | Object・Class・Module | [04_object_class_module](04_object_class_module) |
-| ⏳ | 5 | メソッド探索 | `05_method_lookup` |
+| ✅ | 5 | メソッド探索 | [05_method_lookup](05_method_lookup) |
 | ⏳ | 6 | Moduleのしくみ | `06_module` |
 | ⏳ | 7 | 特異クラス（Eigenclass） | `07_eigenclass` |
 | ⏳ | 8 | define_method | `08_define_method` |

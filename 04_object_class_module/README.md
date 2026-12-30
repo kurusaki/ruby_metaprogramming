@@ -266,7 +266,7 @@ flowchart BT
 - 第2回：[Rubyはすべてオブジェクト](../02_everything_is_object/README.md) — [公開済み動画](https://youtu.be/Wb56Rch6T6U)
 - 第3回：[クラスもオブジェクト](../03_classes_are_objects/README.md) — [公開済み動画](https://youtu.be/FY01axla4uU)
 - 第4回：Object・Class・Module（今回） — [公開済み動画](https://youtu.be/6G0l4ywk4oY)
-- 第5回：メソッド探索 — 予定
+- 第5回：[メソッド探索](../05_method_lookup/README.md) — [公開済み動画](https://youtu.be/iD78dGCltjo)
 - [シリーズ全体の学習ロードマップ](../README.md)
 
 ## 参考資料

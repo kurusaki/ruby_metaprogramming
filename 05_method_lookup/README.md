@@ -6,7 +6,7 @@
 
 前回の[第4回「Object・Class・Module」](../04_object_class_module/README.md)では、3つのクラスの関係を1枚の図に整理しました。では、メソッドを呼び出したとき、Rubyはその図のどこからメソッドを見つけてくるのでしょうか。今回は、Rubyがメソッドを探す道順である「メソッド探索」を確認します。
 
-第5回の動画リンクは公開後に掲載予定です。
+📺 **[動画はこちら](https://youtu.be/iD78dGCltjo)**
 
 ## この回で学ぶこと
 
@@ -269,7 +269,7 @@ flowchart LR
 - 第2回：[Rubyはすべてオブジェクト](../02_everything_is_object/README.md) — [公開済み動画](https://youtu.be/Wb56Rch6T6U)
 - 第3回：[クラスもオブジェクト](../03_classes_are_objects/README.md) — [公開済み動画](https://youtu.be/FY01axla4uU)
 - 第4回：[Object・Class・Module](../04_object_class_module/README.md) — [公開済み動画](https://youtu.be/6G0l4ywk4oY)
-- 第5回：メソッド探索（今回）— 動画公開予定
+- 第5回：メソッド探索（今回）— [公開済み動画](https://youtu.be/iD78dGCltjo)
 - 第6回：Moduleのしくみ — 予定
 - [シリーズ全体の学習ロードマップ](../README.md)
 
